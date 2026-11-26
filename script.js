@@ -75,6 +75,14 @@ const projects = [
   },
 
   {
+    title: "CareBook",
+    desc: "A doctor-booking web app where patients search US doctor listings, pick a date and time for a visit, and keep their health history in one place.",
+    tags: ["React", "Next.js"],
+    link: "https://carebook-lake.vercel.app/",
+    image: "images/carebook.png", // add your screenshot here; a folder icon shows until then
+  },
+
+  {
     title: "More Projects Coming Soon",
     desc: "I'm actively building new full-stack projects with React and Next.js. Check back soon, or reach out to see what I'm currently working on.",
     tags: ["In progress"],
